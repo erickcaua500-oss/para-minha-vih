@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Minha Vih 🤍</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(180deg,#CAF7FF,#F7FDFF);
+    min-height:100vh;
+    text-align:center;
+    overflow-x:hidden;
+}
+.hero{
+    padding:40px 20px;
+}
+.hello{
+    font-size:80px;
+}
+h1{
+    color:#4FC3FF;
+    margin-bottom:10px;
+    font-size:36px;
+}
+.frase{
+    color:#4FC3FF;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+#tempo{
+    font-size:20px;
+    color:#4FC3FF;
+    margin:20px 0;
+    padding:0 15px;
+}
+button{
+    background:#9CF4FF;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:18px;
+    margin-top:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+button:hover{
+    transform:scale(1.05);
+}
+.carta{
+    display:none;
+    max-width:800px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.15);
+}
+.carta h2{
+    color:#4FC3FF;
+    margin-bottom:15px;
+}
+.carta p{
+    line-height:1.8;
+    color:#444;
+    text-align:left;
+}
+.texto-digitando{
+    max-width:800px;
+    margin:30px auto;
+    font-size:24px;
+    color:#4FC3FF;
+    padding:20px;
+    min-height:80px;
+}
+.galeria{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:20px;
+    margin-bottom:40px;
+}
+.galeria img{
+    width:180px;
+    max-width:80%;
+    height:auto;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+.heart{
+    position:fixed;
+    top:-20px;
+    font-size:25px;
+    animation:cair linear forwards;
+    z-index:9999;
+    pointer-events:none;
+}
+@keyframes cair{
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="hello">🎀🤍🎀</div>
+<h1>Para Minha Vih 🤍</h1>
+<p class="frase">
+Eu te vivo minha garota ❤️
+</p>
+<div id="tempo"></div>
+<button onclick="mostrarCarta()">
+💌 Clique Aqui 💌
+</button>
+</section>
+
+
+<div class="texto-digitando" id="mensagem"></div>
+<div class="carta" id="carta">
+<h2>💖 Para Minha Vih 💖</h2>
+<p>
+Meu amor,
+
+Desde o dia em que você entrou na minha vida,
+tudo ficou mais bonito, mais leve e mais fofo.
+
+Sempre que eu penso em ti tudo muda.
+Sua voz acalma meu coração
+e sua companhia transforma momentos simples
+em lembranças inesquecíveis.
+
+Obrigado por cada abraço,
+cada beijo,
+cada conversa,
+cada risada
+e por todo amor que você me dá.
+
+Você é meu lugar favorito,
+minha pessoa favorita
+e um dos maiores presentes que a vida me deu.
+
+Espero viver muitos momentos ao seu lado,
+construir heranças e eu nem estou falando de dinheiro.
+
+Espero que você se sinta amada por mim,
+porque eu te amo.
+
+Eu prometo ser o melhor namorado possível para você.
+
+Eu te amo, amor.
+Eu sempre vou te amar,
+sempre vou te sentir,
+sempre vou te viver.
+
+EU TE VIVO! 🤍
+
+Feliz Dia dos Namorados. ❤️
+
+Com todo meu amor,
+
+Erick 💖
+
+</p>
+</div>
+<!-- FOTO -->
+<div class="galeria">
+    <img src="foto1.jpeg" alt="Nossa foto">
+</div>
+<h3>
+
+<iframe
+width="300"
+height="170"
+src="https://www.youtube.com/embed/aHm76g0UT4g"
+title="Os Anjos Cantam"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+<script>
+// DATA DO NAMORO
+const inicio = new Date("2026-03-01 00:00:00");
+function atualizarTempo(){
+    const agora = new Date();
+    const diferenca = agora - inicio;
+    const dias = Math.floor(diferenca / (1000*60*60*24));
+    const horas = Math.floor(
+        (diferenca % (1000*60*60*24))
+        / (1000*60*60)
+    );
+    const minutos = Math.floor(
+        (diferenca % (1000*60*60))
+        / (1000*60)
+    );
+    const segundos = Math.floor(
+        (diferenca % (1000*60))
+        / 1000
+    );
+    document.getElementById("tempo").innerHTML =
+    `💞 Juntos há ${dias} dias, ${horas} horas, ${minutos} minutos e ${segundos} segundos 💞`;
+}
+setInterval(atualizarTempo,1000);
+atualizarTempo();
+function mostrarCarta(){
+    const carta = document.getElementById("carta");
+    if(carta.style.display === "block"){
+        carta.style.display = "none";
+    }else{
+        carta.style.display = "block";
+    }
+}
+// TEXTO DIGITANDO
+const texto =
+"🤍 Victoria, você é a melhor parte dos meus dias. Obrigado por existir. Eu te vivo! 🤍";
+let i = 0;
+function escrever(){
+    if(i < texto.length){
+        document.getElementById("mensagem").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(escrever,70);
+    }
+}
+escrever();
+// CORAÇÕES CAINDO
+function criarCoracao(){
+    const heart = document.createElement("div");
+    const emojis =
+    ["🤍","🩵","💙","💖","💕","💗","💝"];
+    heart.innerHTML =
+    emojis[Math.floor(Math.random()*emojis.length)];
+    heart.classList.add("heart");
+    heart.style.left =
+    Math.random()*window.innerWidth + "px";
+    heart.style.animationDuration =
+    (Math.random()*3+3) + "s";
+    document.body.appendChild(heart);
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+setInterval(criarCoracao,250);
+</script>
+</body>
